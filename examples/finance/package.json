@@ -1,0 +1,336 @@
+{
+  "schema_version": "0.1",
+  "brief": {
+    "topic": "How Costco makes money",
+    "angle": "Costco's real product is the membership card, not the goods on its shelves",
+    "niche": "business and finance",
+    "channel": "THE MONEY FILES",
+    "audience": {
+      "region": "United States",
+      "language": "en-US",
+      "description": "US adults 18-44 curious about how familiar companies make money"
+    },
+    "target_duration_seconds": 40,
+    "style": "Faceless documentary: calm voiceover, motion graphics, stock B-roll",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "defaults_applied": [
+      "platform YouTube Shorts",
+      "pace documentary (155 wpm)"
+    ]
+  },
+  "research": {
+    "question": "Where does Costco's profit actually come from?",
+    "browsing_available": true,
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Costco Wholesale Corporation Reports Fourth Quarter and Fiscal Year 2024 Operating Results",
+        "publisher": "Costco Wholesale Corporation (investor relations)",
+        "url": "https://investor.costco.com/news/news-details/2024/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2024-Operating-Results/default.aspx",
+        "accessed": "2026-12-06",
+        "type": "primary",
+        "reliability": "high"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "text": "Costco's membership fees were $4,828 million in fiscal 2024 (52 weeks ended September 1, 2024).",
+        "source_ids": [
+          "S1"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C2",
+        "text": "Costco's net income was $7,367 million in fiscal 2024.",
+        "source_ids": [
+          "S1"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C3",
+        "text": "Costco's total revenue was $254,453 million in fiscal 2024, of which net sales were $249,625 million.",
+        "source_ids": [
+          "S1"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C4",
+        "text": "Membership fees were equal to about two thirds (65.5%) of net income in fiscal 2024.",
+        "source_ids": [
+          "S1"
+        ],
+        "status": "derived",
+        "note": "4,828 / 7,367 = 0.655. Fees are revenue and net income is profit; compare them as 'equal to', never 'came from'."
+      },
+      {
+        "id": "C5",
+        "text": "Net income was about 2.9% of total revenue, i.e. less than three cents per dollar.",
+        "source_ids": [
+          "S1"
+        ],
+        "status": "derived",
+        "note": "7,367 / 254,453 = 0.0290"
+      },
+      {
+        "id": "C6",
+        "text": "Membership fees were about 1.9% of total revenue.",
+        "source_ids": [
+          "S1"
+        ],
+        "status": "derived",
+        "note": "4,828 / 254,453 = 0.0190"
+      }
+    ]
+  },
+  "hooks": [
+    {
+      "id": "H1",
+      "type": "number",
+      "text": "Costco keeps less than three cents of every dollar it takes in.",
+      "claim_ids": [
+        "C5"
+      ],
+      "selected": true,
+      "selection_reason": "Names the brand in the first word, the number is exact and surprising, and the first frame (a dollar and three pennies) is obvious."
+    },
+    {
+      "id": "H2",
+      "type": "contrarian",
+      "text": "Costco's real product isn't on its shelves.",
+      "claim_ids": [
+        "C4"
+      ],
+      "selected": false
+    },
+    {
+      "id": "H3",
+      "type": "question",
+      "text": "Why would a store charge you before you buy anything?",
+      "claim_ids": [
+        "C1"
+      ],
+      "selected": false
+    }
+  ],
+  "script": {
+    "narration": "Costco keeps less than three cents of every dollar it takes in. In fiscal 2024, that was about two hundred fifty-four billion dollars in revenue. Profit? Seven point four billion. So what actually pays the bills? The card in your wallet. Membership fees brought in four point eight billion dollars that year. That's equal to about two thirds of Costco's entire net income. The groceries, the TVs, the giant packs of paper towels all run on razor-thin margins. They give you a reason to renew. Costco isn't a store that sells memberships. It's a membership that happens to run a store.",
+    "pace": "documentary",
+    "word_count": 102,
+    "estimated_seconds": 39.5,
+    "voice_direction": "Calm, low, precise. Slight pause before each number. No hype."
+  },
+  "storyboard": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 4.6,
+      "narration": "Costco keeps less than three cents of every dollar it takes in.",
+      "on_screen_text": "Less than 3¢ per $1",
+      "visual": {
+        "type": "ai_image",
+        "description": "A single dollar bill and three pennies on a dark table",
+        "image_prompt": "A single US one-dollar bill lying flat on a dark wooden table with three copper pennies beside it, top-down, centered with space above for text, soft overhead light, muted teal and amber grade, 35mm documentary look, vertical 9:16",
+        "video_prompt": "Starting on the bill and pennies; the bill slides out of frame leaving only the pennies; 3 seconds",
+        "camera": "slow top-down push-in"
+      },
+      "claim_ids": [
+        "C5"
+      ],
+      "audio": {
+        "sfx": "soft register tick"
+      }
+    },
+    {
+      "scene": 2,
+      "start": 4.6,
+      "end": 10.0,
+      "narration": "In fiscal 2024, that was about two hundred fifty-four billion dollars in revenue.",
+      "on_screen_text": "$254.5B revenue (FY2024)",
+      "visual": {
+        "type": "stock",
+        "description": "Wide shot of a busy warehouse-club aisle with full pallets",
+        "camera": "slow dolly forward"
+      },
+      "claim_ids": [
+        "C3"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 10.0,
+      "end": 11.9,
+      "narration": "Profit? Seven point four billion.",
+      "on_screen_text": "Net income: $7.37B",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "A tall bar labelled Revenue $254.5B shrinks to a thin sliver labelled Net income $7.37B"
+      },
+      "claim_ids": [
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 11.9,
+      "end": 16.2,
+      "narration": "So what actually pays the bills? The card in your wallet.",
+      "on_screen_text": "So what pays the bills?",
+      "visual": {
+        "type": "ai_image",
+        "description": "A hand sliding a blank membership card out of a wallet",
+        "image_prompt": "Close-up of a hand pulling a plain blank plastic membership card from a brown leather wallet, no logos or text, shallow depth of field, muted teal and amber grade, 35mm documentary look, vertical 9:16",
+        "video_prompt": "Starting on the wallet; the card slides out and tilts toward camera as light glints across it; 3 seconds",
+        "camera": "macro push-in"
+      },
+      "claim_ids": []
+    },
+    {
+      "scene": 5,
+      "start": 16.2,
+      "end": 20.5,
+      "narration": "Membership fees brought in four point eight billion dollars that year.",
+      "on_screen_text": "$4.83B in membership fees",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "Counter animates from $0 to $4,828M over the card graphic"
+      },
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 20.5,
+      "end": 24.8,
+      "narration": "That's equal to about two thirds of Costco's entire net income.",
+      "on_screen_text": "≈ 2/3 of net income",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "Two bars side by side: Membership fees $4.83B next to Net income $7.37B, the first reaching two thirds of the second"
+      },
+      "claim_ids": [
+        "C4"
+      ],
+      "audio": {
+        "sfx": "low hit"
+      }
+    },
+    {
+      "scene": 7,
+      "start": 24.8,
+      "end": 30.6,
+      "narration": "The groceries, the TVs, the giant packs of paper towels all run on razor-thin margins.",
+      "on_screen_text": "Razor-thin margins",
+      "visual": {
+        "type": "stock",
+        "description": "Quick cuts: bulk groceries, a TV display wall, stacked paper towels",
+        "camera": "fast match cuts every 1.5s"
+      },
+      "claim_ids": [
+        "C5"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 30.6,
+      "end": 33.3,
+      "narration": "They give you a reason to renew.",
+      "on_screen_text": "The reason you renew",
+      "visual": {
+        "type": "stock",
+        "description": "A shopper's hand placing a bulk pack into a cart",
+        "camera": "static close-up"
+      },
+      "claim_ids": []
+    },
+    {
+      "scene": 9,
+      "start": 33.3,
+      "end": 39.5,
+      "narration": "Costco isn't a store that sells memberships. It's a membership that happens to run a store.",
+      "on_screen_text": "A membership that runs a store",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "Text reveal over a slow zoom out of the blank card from scene 4"
+      },
+      "claim_ids": []
+    }
+  ],
+  "sound_design": {
+    "voice": "Creator's own voice or a licensed synthetic narrator voice that does not imitate a real person",
+    "music": "Low, minimal pulse from the YouTube Audio Library, ducked -18 dB under voice",
+    "notes": "Soft cash-register tick on scene 1, low hit on the scene 6 reveal."
+  },
+  "metadata": {
+    "title": "Costco's Real Product Isn't on the Shelves",
+    "alt_titles": [
+      "Costco Keeps Less Than 3 Cents per Dollar. Here's the Catch",
+      "The $4.8 Billion Card in Your Wallet"
+    ],
+    "description": "Costco took in about $254 billion in fiscal 2024 but kept about $7.4 billion as profit. Its membership fees, $4.8 billion, were equal to about two thirds of that.\n\nSource: Costco FY2024 results, https://investor.costco.com/news/news-details/2024/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2024-Operating-Results/default.aspx\n\nFor education and entertainment only. Not financial advice.",
+    "hashtags": [
+      "#Costco",
+      "#BusinessExplained",
+      "#MoneyFacts",
+      "#Shorts"
+    ],
+    "pinned_comment": "Do you renew your membership every year, or did you cancel? Curious what keeps people paying."
+  },
+  "compliance": {
+    "synthetic_disclosure": "review",
+    "disclosure_reason": "Scenes 1 and 4 use photorealistic AI images of generic objects (cash, a hand with a card). No real people or events are depicted; the creator should decide at upload.",
+    "disclaimer": "For education and entertainment only. Not financial advice.",
+    "asset_notes": [
+      "Do not generate the Costco logo or a replica membership card; scene 4 uses a blank generic card.",
+      "Scenes 2, 7 and 8 warehouse footage must come from a stock library licensed for commercial YouTube use, or the channel's own filming where permitted.",
+      "All figures come from Costco's FY2024 earnings release; re-check if a newer fiscal year has been reported before publishing."
+    ],
+    "human_input": "Angle, narration and fact selection written for this episode; the creator records or approves the voiceover and final edit.",
+    "human_approval_required": true,
+    "auto_publish": false
+  },
+  "quality": {
+    "improvements": [
+      "Test H2 as the hook on a follow-up Short and compare 3-second retention in YouTube Analytics.",
+      "Replace the scene 7 stock montage with a single bulk-product shot to cut visual noise."
+    ],
+    "scores": {
+      "hook_strength": {
+        "score": 8,
+        "rationale": "Brand named in the first word with a precise, counter-intuitive number."
+      },
+      "curiosity_gap": {
+        "score": 8,
+        "rationale": "The 'what pays the bills' question stays open until scene 5."
+      },
+      "retention_potential": {
+        "score": 8,
+        "rationale": "Visual change every 2-4 s and a quotable payoff line."
+      },
+      "originality": {
+        "score": 7,
+        "rationale": "Familiar topic, but the 'membership that runs a store' framing gives it a distinct angle."
+      },
+      "visual_potential": {
+        "score": 7,
+        "rationale": "Strong data graphics; scenes 2 and 7 depend on generic stock B-roll."
+      },
+      "audience_relevance": {
+        "score": 9,
+        "rationale": "Costco is a near-universal US reference point and figures are in dollars."
+      },
+      "factual_confidence": {
+        "score": 9,
+        "rationale": "Every figure traces to Costco's own FY2024 release; derived ratios show their math."
+      }
+    },
+    "overall": 8.0,
+    "verdict": "production_ready"
+  }
+}

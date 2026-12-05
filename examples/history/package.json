@@ -1,0 +1,370 @@
+{
+  "schema_version": "0.1",
+  "brief": {
+    "topic": "How radio saved the Eiffel Tower",
+    "angle": "Paris's most famous landmark was meant to be temporary and survived by becoming useful",
+    "niche": "history",
+    "audience": {
+      "region": "United States",
+      "language": "en-US",
+      "description": "General audience who enjoy surprising history facts"
+    },
+    "target_duration_seconds": 35,
+    "style": "Faceless documentary: archival photos, warm narration",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "defaults_applied": [
+      "platform YouTube Shorts",
+      "pace documentary (155 wpm)"
+    ]
+  },
+  "research": {
+    "question": "Why wasn't the Eiffel Tower taken down after its permit ran out?",
+    "browsing_available": true,
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Why was the Eiffel Tower kept?",
+        "publisher": "Société d'Exploitation de la Tour Eiffel (official site)",
+        "url": "https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower",
+        "accessed": "2026-12-06",
+        "type": "primary",
+        "reliability": "high"
+      },
+      {
+        "id": "S2",
+        "title": "The Eiffel Tower",
+        "publisher": "Chemins de mémoire, French Ministry of the Armed Forces",
+        "url": "https://www.cheminsdememoire.gouv.fr/en/eiffel-tower",
+        "accessed": "2026-12-06",
+        "type": "institutional",
+        "reliability": "high"
+      },
+      {
+        "id": "S3",
+        "title": "The Eiffel Tower Laboratory",
+        "publisher": "Société d'Exploitation de la Tour Eiffel (official site)",
+        "url": "https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science",
+        "accessed": "2026-12-06",
+        "type": "primary",
+        "reliability": "high"
+      },
+      {
+        "id": "S4",
+        "title": "History.com article on how the Eiffel Tower survived",
+        "publisher": "History.com (A&E Television Networks)",
+        "url": "https://www.history.com/articles/eiffel-tower-survival",
+        "accessed": "2026-12-06",
+        "type": "journalism",
+        "reliability": "medium"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "text": "The Eiffel Tower was built for the 1889 Exposition Universelle (World's Fair) in Paris.",
+        "source_ids": [
+          "S2"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C2",
+        "text": "Gustave Eiffel had only a 20-year permit to use the land; the tower was then to be handed to the City of Paris.",
+        "source_ids": [
+          "S1"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C3",
+        "text": "The tower was originally supposed to be dismantled after 20 years.",
+        "source_ids": [
+          "S3"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C4",
+        "text": "Eiffel gave the tower a scientific purpose, using it for experiments.",
+        "source_ids": [
+          "S3"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C5",
+        "text": "In 1901 Eiffel approached the military about using the tower as a long-distance radio antenna.",
+        "source_ids": [
+          "S2"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C6",
+        "text": "A permanent radio station was installed in the tower in 1906.",
+        "source_ids": [
+          "S2"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C7",
+        "text": "Its use as a radio antenna saved the tower from destruction.",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C8",
+        "text": "Eiffel's concession was extended by 70 years starting January 1, 1910.",
+        "source_ids": [
+          "S4"
+        ],
+        "status": "needs_review",
+        "note": "Found only in secondary sources; no primary municipal record located. Parked: not used in the script."
+      },
+      {
+        "id": "C9",
+        "text": "The original 20-year permit would have run out around 1909.",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "status": "derived",
+        "note": "1889 + 20 = 1909"
+      }
+    ]
+  },
+  "hooks": [
+    {
+      "id": "H1",
+      "type": "mystery",
+      "text": "The Eiffel Tower was built with an expiration date.",
+      "claim_ids": [
+        "C2",
+        "C3"
+      ],
+      "selected": true,
+      "selection_reason": "Short, surprising, and the subject is the first word; the iconic image makes the first frame effortless."
+    },
+    {
+      "id": "H2",
+      "type": "story",
+      "text": "In 1889, Paris got a tower it was planning to lose.",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "selected": false
+    },
+    {
+      "id": "H3",
+      "type": "question",
+      "text": "How did a radio antenna save the Eiffel Tower?",
+      "claim_ids": [
+        "C7"
+      ],
+      "selected": false
+    }
+  ],
+  "script": {
+    "narration": "The Eiffel Tower was built with an expiration date. It went up for the 1889 World's Fair, and Gustave Eiffel only had a twenty-year permit for the land. After that, it was supposed to come down. So Eiffel gave his tower a job. He turned it into a science lab, and in 1901 he pitched it to the military as a giant radio antenna. By 1906 it housed a permanent radio station. The tower Paris almost lost became too useful to tear down. Its most famous view was saved by an invisible signal.",
+    "pace": "documentary",
+    "word_count": 96,
+    "estimated_seconds": 37.2,
+    "voice_direction": "Warm storyteller tone, unhurried, a small smile on the payoff line."
+  },
+  "storyboard": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 3.5,
+      "narration": "The Eiffel Tower was built with an expiration date.",
+      "on_screen_text": "Built to be temporary",
+      "visual": {
+        "type": "archival",
+        "description": "Archival photo of the tower under construction, slow zoom",
+        "camera": "slow push-in"
+      },
+      "claim_ids": [
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3.5,
+      "end": 11.2,
+      "narration": "It went up for the 1889 World's Fair, and Gustave Eiffel only had a twenty-year permit for the land.",
+      "on_screen_text": "1889 · 20-year permit",
+      "visual": {
+        "type": "archival",
+        "description": "Archival photo of the 1889 Exposition grounds with the tower",
+        "camera": "slow pan up"
+      },
+      "claim_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 11.2,
+      "end": 14.3,
+      "narration": "After that, it was supposed to come down.",
+      "on_screen_text": "Then: dismantle",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "Timeline 1889 to 1909 with a red marker at 1909"
+      },
+      "claim_ids": [
+        "C3",
+        "C9"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 14.3,
+      "end": 19.7,
+      "narration": "So Eiffel gave his tower a job. He turned it into a science lab,",
+      "on_screen_text": "Plan B: make it useful",
+      "visual": {
+        "type": "archival",
+        "description": "Archival photo of scientific instruments on the tower"
+      },
+      "claim_ids": [
+        "C4"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 19.7,
+      "end": 25.5,
+      "narration": "and in 1901 he pitched it to the military as a giant radio antenna.",
+      "on_screen_text": "1901: a radio antenna",
+      "visual": {
+        "type": "ai_image",
+        "description": "Reconstruction of an early wireless telegraph room, labelled illustration",
+        "image_prompt": "Early 1900s wireless telegraph room with brass instruments and coiled wires, sepia tone, soft window light, no people's faces visible, documentary illustration, vertical 9:16",
+        "video_prompt": "Starting on the instruments; a spark flickers in the coil; 3 seconds",
+        "camera": "slow dolly right"
+      },
+      "claim_ids": [
+        "C5"
+      ],
+      "audio": {
+        "sfx": "morse beeps"
+      }
+    },
+    {
+      "scene": 6,
+      "start": 25.5,
+      "end": 29.0,
+      "narration": "By 1906 it housed a permanent radio station.",
+      "on_screen_text": "1906: permanent station",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "Radio waves ripple out from the tower silhouette across a map of France"
+      },
+      "claim_ids": [
+        "C6"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 29.0,
+      "end": 33.3,
+      "narration": "The tower Paris almost lost became too useful to tear down.",
+      "on_screen_text": "Too useful to lose",
+      "visual": {
+        "type": "archival",
+        "description": "Early 1900s photo of the completed tower"
+      },
+      "claim_ids": [
+        "C7"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 33.3,
+      "end": 37.2,
+      "narration": "Its most famous view was saved by an invisible signal.",
+      "on_screen_text": "Saved by a signal",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "Tower silhouette with a pulsing signal at the top, fade out"
+      },
+      "claim_ids": []
+    }
+  ],
+  "sound_design": {
+    "voice": "Creator's own voice or a licensed generic synthetic narrator voice",
+    "music": "Light period-style piano from the YouTube Audio Library",
+    "notes": "Faint Morse-code beeps under scenes 5-6."
+  },
+  "metadata": {
+    "title": "The Eiffel Tower Had an Expiration Date",
+    "alt_titles": [
+      "How Radio Saved the Eiffel Tower"
+    ],
+    "description": "The Eiffel Tower was only meant to stand for 20 years. Radio changed that.\n\nSources:\nTour Eiffel official site: https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower\nTour Eiffel official site: https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science\nChemins de mémoire: https://www.cheminsdememoire.gouv.fr/en/eiffel-tower",
+    "hashtags": [
+      "#EiffelTower",
+      "#History",
+      "#Paris",
+      "#Shorts"
+    ]
+  },
+  "compliance": {
+    "synthetic_disclosure": "review",
+    "disclosure_reason": "Scene 5 is a realistic-looking AI reconstruction of an early radio room. Label it 'illustration' on screen and consider the AI disclosure at upload.",
+    "asset_notes": [
+      "Use construction-era photographs only from archives that state the item is public domain or free to reuse, and record the item id.",
+      "Do not use modern photos of the tower's night lighting without checking the operator's image-rights policy."
+    ],
+    "human_input": "Story structure, fact selection and narration written for this episode; reviewed by the creator.",
+    "human_approval_required": true,
+    "auto_publish": false
+  },
+  "quality": {
+    "improvements": [
+      "Find a dated archival photo of the tower's antenna equipment to replace the AI reconstruction in scene 5.",
+      "If C8 can be verified in a primary source, a follow-up Short on the 1910 extension could work."
+    ],
+    "scores": {
+      "hook_strength": {
+        "score": 8,
+        "rationale": "Surprising premise about the most recognizable landmark, in eight words."
+      },
+      "curiosity_gap": {
+        "score": 8,
+        "rationale": "The 'how did it survive' question holds until the radio reveal in scene 5."
+      },
+      "retention_potential": {
+        "score": 7,
+        "rationale": "Archival stills risk feeling static; motion and zooms are essential."
+      },
+      "originality": {
+        "score": 7,
+        "rationale": "The fact is known to history fans but rarely told through the 'it got a job' framing."
+      },
+      "visual_potential": {
+        "score": 7,
+        "rationale": "Good archival material exists, but rights must be confirmed per item."
+      },
+      "audience_relevance": {
+        "score": 8,
+        "rationale": "Universal landmark; the World's Fair reference is clear to US viewers."
+      },
+      "factual_confidence": {
+        "score": 8,
+        "rationale": "Core facts from the operator's site and a French government page; the 70-year extension is parked."
+      }
+    },
+    "overall": 7.6,
+    "verdict": "production_ready"
+  }
+}

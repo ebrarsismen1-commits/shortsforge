@@ -1,0 +1,79 @@
+{
+  "schema_version": "0.1",
+  "brief": {
+    "topic": "<what the Short is about>",
+    "angle": "<the specific take that makes this version original>",
+    "niche": "<channel niche, e.g. business and finance>",
+    "channel": "<optional channel name>",
+    "audience": {"region": "United States", "language": "en-US", "description": "<who is watching>"},
+    "target_duration_seconds": 40,
+    "style": "Faceless documentary",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "defaults_applied": ["<list any defaults you assumed>"]
+  },
+  "research": {
+    "question": "<the one question this Short answers>",
+    "browsing_available": true,
+    "sources": [
+      {"id": "S1", "title": "<page title>", "publisher": "<organization>", "url": "https://<exact url you read>", "accessed": "YYYY-MM-DD", "type": "primary", "reliability": "high"}
+    ],
+    "claims": [
+      {"id": "C1", "text": "<one checkable fact, figures copied exactly>", "source_ids": ["S1"], "status": "verified"},
+      {"id": "C2", "text": "<a ratio or conversion of verified claims>", "source_ids": ["S1"], "status": "derived", "note": "<show the arithmetic>"}
+    ]
+  },
+  "hooks": [
+    {"id": "H1", "type": "number", "text": "<hook 1>", "claim_ids": ["C1"], "selected": true, "selection_reason": "<why this one>"},
+    {"id": "H2", "type": "contrarian", "text": "<hook 2>", "claim_ids": [], "selected": false},
+    {"id": "H3", "type": "question", "text": "<hook 3>", "claim_ids": [], "selected": false}
+  ],
+  "script": {
+    "narration": "<full narration; must equal the scene narrations joined with spaces>",
+    "pace": "documentary",
+    "word_count": 0,
+    "estimated_seconds": 0,
+    "voice_direction": "<tone and delivery notes>"
+  },
+  "storyboard": [
+    {
+      "scene": 1, "start": 0.0, "end": 3.2,
+      "narration": "<the selected hook, spoken>",
+      "on_screen_text": "<2-6 words>",
+      "visual": {"type": "ai_image", "description": "<what we see>", "image_prompt": "<still prompt>", "video_prompt": "<motion prompt>", "camera": "<camera move>"},
+      "audio": {"sfx": "<optional>", "music": "<optional>"},
+      "claim_ids": ["C1"]
+    }
+  ],
+  "sound_design": {"voice": "<voice source and direction>", "music": "<track source and mood>", "notes": "<cues>"},
+  "metadata": {
+    "title": "<100 characters or fewer>",
+    "alt_titles": ["<alternative>"],
+    "description": "<summary, source URLs, disclaimer if needed>",
+    "hashtags": ["#Topic", "#Niche", "#Shorts"],
+    "pinned_comment": "<optional discussion prompt>"
+  },
+  "compliance": {
+    "synthetic_disclosure": "review",
+    "disclosure_reason": "<why>",
+    "disclaimer": "<required for finance, health, legal topics>",
+    "asset_notes": ["<licensing or rights notes>"],
+    "human_input": "<what the creator contributes>",
+    "human_approval_required": true,
+    "auto_publish": false
+  },
+  "quality": {
+    "scores": {
+      "hook_strength": {"score": 1, "rationale": "<specific reason>"},
+      "curiosity_gap": {"score": 1, "rationale": "<specific reason>"},
+      "retention_potential": {"score": 1, "rationale": "<specific reason>"},
+      "originality": {"score": 1, "rationale": "<specific reason>"},
+      "visual_potential": {"score": 1, "rationale": "<specific reason>"},
+      "audience_relevance": {"score": 1, "rationale": "<specific reason>"},
+      "factual_confidence": {"score": 1, "rationale": "<specific reason>"}
+    },
+    "overall": 1.0,
+    "verdict": "reject",
+    "improvements": ["<concrete next step>"]
+  }
+}

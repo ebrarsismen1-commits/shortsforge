@@ -1,0 +1,355 @@
+{
+  "schema_version": "0.1",
+  "brief": {
+    "topic": "Why GPS needs Einstein's relativity",
+    "angle": "The map on your phone is a daily, practical test of relativity",
+    "niche": "science and technology",
+    "audience": {
+      "region": "United States",
+      "language": "en-US",
+      "description": "Curious general audience, teens and adults, no physics background"
+    },
+    "target_duration_seconds": 40,
+    "style": "Faceless explainer: energetic voiceover, motion graphics, space visuals",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "defaults_applied": [
+      "platform YouTube Shorts"
+    ]
+  },
+  "research": {
+    "question": "Why do GPS satellites need relativity corrections, and how big are they?",
+    "browsing_available": true,
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Putting Einstein to the Test",
+        "publisher": "National Institute of Standards and Technology (NIST)",
+        "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test",
+        "accessed": "2026-12-06",
+        "type": "institutional",
+        "reliability": "high"
+      },
+      {
+        "id": "S2",
+        "title": "Real-World Relativity: The GPS Navigation System",
+        "publisher": "The Ohio State University, Department of Astronomy",
+        "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html",
+        "accessed": "2026-12-06",
+        "type": "institutional",
+        "reliability": "high"
+      },
+      {
+        "id": "S3",
+        "title": "100 Years of General Relativity",
+        "publisher": "NASA Goddard Space Flight Center",
+        "url": "https://asd.gsfc.nasa.gov/blueshift/index.php/2015/11/25/100-years-of-general-relativity/",
+        "accessed": "2026-12-06",
+        "type": "institutional",
+        "reliability": "high"
+      },
+      {
+        "id": "S4",
+        "title": "Global Positioning System Receivers and Relativity",
+        "publisher": "NIST Time and Frequency Division",
+        "url": "https://tf.nist.gov/general/pdf/1274.pdf",
+        "accessed": "2026-12-06",
+        "type": "primary",
+        "reliability": "high"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "text": "Because of their orbital speed, GPS satellite clocks run slower than ground clocks by about 7 microseconds per day (special relativity).",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C2",
+        "text": "Because gravity is weaker at their altitude, GPS satellite clocks run faster than ground clocks by about 45 microseconds per day (general relativity).",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C3",
+        "text": "The net effect is that GPS satellite clocks gain about 38 microseconds per day relative to ground clocks.",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C4",
+        "text": "Without relativistic corrections, GPS position errors would accumulate at roughly 10 kilometers per day.",
+        "source_ids": [
+          "S2",
+          "S3"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C5",
+        "text": "GPS satellite clocks are set with a fixed frequency offset before launch to compensate for relativistic effects.",
+        "source_ids": [
+          "S4"
+        ],
+        "status": "verified"
+      },
+      {
+        "id": "C6",
+        "text": "A 38-microsecond timing error at the speed of light corresponds to about 11 km of distance.",
+        "source_ids": [
+          "S1"
+        ],
+        "status": "derived",
+        "note": "38e-6 s x 299,792 km/s = 11.4 km. Consistent with C4's 'roughly 10 km'; narration uses C4."
+      }
+    ]
+  },
+  "hooks": [
+    {
+      "id": "H1",
+      "type": "stakes",
+      "text": "Without Einstein, your phone's map would drift about ten kilometers a day.",
+      "claim_ids": [
+        "C4"
+      ],
+      "selected": true,
+      "selection_reason": "Personal stakes plus a famous name; the viewer immediately pictures their own map app."
+    },
+    {
+      "id": "H2",
+      "type": "number",
+      "text": "GPS satellites gain thirty-eight microseconds every single day.",
+      "claim_ids": [
+        "C3"
+      ],
+      "selected": false
+    },
+    {
+      "id": "H3",
+      "type": "mystery",
+      "text": "Every GPS satellite is set to the wrong time on purpose.",
+      "claim_ids": [
+        "C5"
+      ],
+      "selected": false
+    }
+  ],
+  "script": {
+    "narration": "Without Einstein, your phone's map would drift about ten kilometers a day. GPS works by timing signals from satellites, so their clocks have to be nearly perfect. But up there, time runs differently. The satellites move fast, which slows their clocks by about seven microseconds a day. They also sit in weaker gravity, which speeds them up by about forty-five. Net result: thirty-eight microseconds fast, every single day. Sounds tiny. But signals travel at the speed of light, so that error adds up to kilometers. Engineers fix it by setting the satellite clocks to tick slightly slow before launch. Relativity isn't just a theory. It's in your pocket.",
+    "pace": "energetic",
+    "word_count": 108,
+    "estimated_seconds": 37.0,
+    "voice_direction": "Upbeat and clear, slight lift on numbers, crisp consonants."
+  },
+  "storyboard": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 4.1,
+      "narration": "Without Einstein, your phone's map would drift about ten kilometers a day.",
+      "on_screen_text": "~10 km off. Every day.",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "A phone map where the location dot slides away from a street grid"
+      },
+      "claim_ids": [
+        "C4"
+      ],
+      "audio": {
+        "sfx": "glitch"
+      }
+    },
+    {
+      "scene": 2,
+      "start": 4.1,
+      "end": 9.2,
+      "narration": "GPS works by timing signals from satellites, so their clocks have to be nearly perfect.",
+      "on_screen_text": "It's all about timing",
+      "visual": {
+        "type": "illustration",
+        "description": "Stylized satellites orbiting Earth sending pulses to a phone",
+        "image_prompt": "Stylized illustration of four satellites orbiting a glowing Earth, thin light pulses travelling down to a smartphone, flat vector style, dark navy background, vertical 9:16",
+        "video_prompt": "Starting on the satellites; pulses travel down to the phone in sequence; 4 seconds",
+        "camera": "slow orbit"
+      },
+      "claim_ids": []
+    },
+    {
+      "scene": 3,
+      "start": 9.2,
+      "end": 11.3,
+      "narration": "But up there, time runs differently.",
+      "on_screen_text": "Time runs differently up there",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "A clock face that subtly speeds up"
+      },
+      "claim_ids": []
+    },
+    {
+      "scene": 4,
+      "start": 11.3,
+      "end": 16.1,
+      "narration": "The satellites move fast, which slows their clocks by about seven microseconds a day.",
+      "on_screen_text": "Speed: -7 μs/day",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "A satellite streaks across; a clock counter ticks down 7"
+      },
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 16.1,
+      "end": 20.6,
+      "narration": "They also sit in weaker gravity, which speeds them up by about forty-five.",
+      "on_screen_text": "Weaker gravity: +45 μs/day",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "Earth's gravity field lines thin out with altitude; counter ticks up 45"
+      },
+      "claim_ids": [
+        "C2"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 20.6,
+      "end": 23.3,
+      "narration": "Net result: thirty-eight microseconds fast, every single day.",
+      "on_screen_text": "Net: +38 μs/day",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "-7 and +45 merge into +38"
+      },
+      "claim_ids": [
+        "C3"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 23.3,
+      "end": 29.1,
+      "narration": "Sounds tiny. But signals travel at the speed of light, so that error adds up to kilometers.",
+      "on_screen_text": "Tiny time = big distance",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "A light beam stretches across a map ruler"
+      },
+      "claim_ids": [
+        "C4",
+        "C6"
+      ],
+      "audio": {
+        "sfx": "whoosh"
+      }
+    },
+    {
+      "scene": 8,
+      "start": 29.1,
+      "end": 33.9,
+      "narration": "Engineers fix it by setting the satellite clocks to tick slightly slow before launch.",
+      "on_screen_text": "Set slow before launch",
+      "visual": {
+        "type": "illustration",
+        "description": "Stylized satellite on a launch pad with a clock dial being turned down",
+        "image_prompt": "Flat vector illustration of a satellite on a launch stand with a large clock dial beside it being nudged back, dark navy background, vertical 9:16"
+      },
+      "claim_ids": [
+        "C5"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 33.9,
+      "end": 37.0,
+      "narration": "Relativity isn't just a theory. It's in your pocket.",
+      "on_screen_text": "Relativity is in your pocket",
+      "visual": {
+        "type": "motion_graphic",
+        "description": "Zoom out from the map dot to a phone in a pocket silhouette"
+      },
+      "claim_ids": []
+    }
+  ],
+  "sound_design": {
+    "voice": "Creator's own voice or a licensed generic synthetic narrator voice",
+    "music": "Light electronic pulse from the YouTube Audio Library, ducked under voice",
+    "notes": "Clock tick bed under scenes 3-5; whoosh on the scene 7 reveal."
+  },
+  "metadata": {
+    "title": "Your Phone's Map Needs Einstein",
+    "alt_titles": [
+      "GPS Satellites Gain 38 Microseconds a Day",
+      "Relativity Is in Your Pocket"
+    ],
+    "description": "GPS satellite clocks drift about 38 microseconds a day because of relativity. Here is why, and how engineers fix it.\n\nSources:\nNIST: https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test\nOhio State University: https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\nNASA Goddard: https://asd.gsfc.nasa.gov/blueshift/index.php/2015/11/25/100-years-of-general-relativity/\nNIST technical paper: https://tf.nist.gov/general/pdf/1274.pdf",
+    "hashtags": [
+      "#GPS",
+      "#Physics",
+      "#Einstein",
+      "#Shorts"
+    ]
+  },
+  "compliance": {
+    "synthetic_disclosure": "not_required",
+    "disclosure_reason": "Visuals are stylized motion graphics and clearly illustrative space renders; no realistic people, places, or events are depicted.",
+    "asset_notes": [
+      "Satellite renders are generated as stylized illustrations; do not use a specific real satellite's mission imagery without checking its licence.",
+      "NASA imagery is generally usable but check the specific item's terms and avoid implying NASA endorsement."
+    ],
+    "human_input": "Topic choice, simplification of the physics, and narration written for this episode; reviewed by the creator.",
+    "human_approval_required": true,
+    "auto_publish": false
+  },
+  "quality": {
+    "improvements": [
+      "Add a 1-second on-screen diagram showing the two effects pulling in opposite directions.",
+      "Consider a loop ending that returns to the drifting map from scene 1."
+    ],
+    "scores": {
+      "hook_strength": {
+        "score": 9,
+        "rationale": "Personal stakes, a famous name, and a concrete distance in the first sentence."
+      },
+      "curiosity_gap": {
+        "score": 7,
+        "rationale": "The 'why' opens well, but scene 3 resolves the question a little early."
+      },
+      "retention_potential": {
+        "score": 8,
+        "rationale": "Numbers build in sequence (-7, +45, +38), giving a sense of progress."
+      },
+      "originality": {
+        "score": 6,
+        "rationale": "Well-known science fact; the 'in your pocket' framing helps but the angle is common."
+      },
+      "visual_potential": {
+        "score": 8,
+        "rationale": "Every number has a clear motion-graphic treatment."
+      },
+      "audience_relevance": {
+        "score": 8,
+        "rationale": "Everyone uses map apps; metric units may need miles for some US viewers."
+      },
+      "factual_confidence": {
+        "score": 9,
+        "rationale": "Figures agree across NIST, Ohio State and NASA pages."
+      }
+    },
+    "overall": 7.9,
+    "verdict": "production_ready"
+  }
+}

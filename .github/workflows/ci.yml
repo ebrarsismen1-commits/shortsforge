@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install dev dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Run tests
+        run: pytest
+      - name: Validate examples
+        run: |
+          for f in examples/*/package.json; do
+            python skills/youtube-shorts/scripts/validate_package.py "$f" --strict
+          done
+      - name: Scripts run without third-party packages
+        run: |
+          python -I -m venv /tmp/bare
+          /tmp/bare/bin/python skills/youtube-shorts/scripts/validate_package.py examples/finance/package.json --strict
+          /tmp/bare/bin/python skills/youtube-shorts/scripts/estimate_duration.py --text "Hello from a clean environment." --target 2
