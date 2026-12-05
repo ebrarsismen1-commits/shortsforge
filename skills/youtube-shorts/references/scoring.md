@@ -22,7 +22,7 @@ in the package.
 
 ## Overall
 
-`overall = sum(score x weight)`, rounded to one decimal.
+`overall = sum(score x weight)`, rounded half up to one decimal (7.55 becomes 7.6).
 
 ## Verdict rules (applied in this order)
 

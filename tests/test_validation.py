@@ -204,6 +204,16 @@ def test_weights_sum_to_one():
     assert sum(vp.WEIGHTS.values()) == pytest.approx(1.0)
 
 
+def test_overall_rounds_half_up_on_every_python():
+    # Exactly 7.55 and 7.85: float sums round these differently on 3.11 and 3.12+.
+    history = _scores(hook_strength=8, curiosity_gap=8, retention_potential=7, originality=7,
+                      visual_potential=7, audience_relevance=8, factual_confidence=8)
+    assert vp.compute_overall(history) == 7.6
+    technology = _scores(hook_strength=9, curiosity_gap=7, retention_potential=8, originality=6,
+                         visual_potential=8, audience_relevance=8, factual_confidence=9)
+    assert vp.compute_overall(technology) == 7.9
+
+
 def test_overall_is_weighted_mean():
     assert vp.compute_overall(_scores()) == 8.0
     assert vp.compute_overall(dict.fromkeys(vp.WEIGHTS, 10)) == 10.0

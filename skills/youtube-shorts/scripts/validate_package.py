@@ -22,6 +22,7 @@ import json
 import re
 import sys
 from dataclasses import dataclass, field
+from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 from typing import Any
 
@@ -32,15 +33,17 @@ SKILL_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_SCHEMA = SKILL_DIR / "assets" / "short.schema.json"
 
 SHORTS_MAX_SECONDS = 180
-WEIGHTS: dict[str, float] = {
-    "hook_strength": 0.20,
-    "curiosity_gap": 0.15,
-    "retention_potential": 0.20,
-    "originality": 0.15,
-    "visual_potential": 0.10,
-    "audience_relevance": 0.10,
-    "factual_confidence": 0.10,
+# Weights in whole percent so the overall score is exact integer arithmetic.
+WEIGHT_PERCENT: dict[str, int] = {
+    "hook_strength": 20,
+    "curiosity_gap": 15,
+    "retention_potential": 20,
+    "originality": 15,
+    "visual_potential": 10,
+    "audience_relevance": 10,
+    "factual_confidence": 10,
 }
+WEIGHTS: dict[str, float] = {k: v / 100 for k, v in WEIGHT_PERCENT.items()}
 FINANCE_WORDS = ("finance", "money", "invest", "wealth", "stock", "crypto", "business", "economics")
 TIMELINE_TOLERANCE = 0.05
 
@@ -181,7 +184,13 @@ def schema_errors(value: Any, schema: dict, root: dict | None = None, path: str 
 # --------------------------------------------------------------------------
 
 def compute_overall(scores: dict[str, int]) -> float:
-    return round(sum(scores[k] * w for k, w in WEIGHTS.items()), 1)
+    """Weighted mean rounded half up to one decimal (7.55 -> 7.6).
+
+    Integer arithmetic keeps the result identical on every Python version;
+    float sums differ between 3.11 and 3.12+ at exact .x5 boundaries.
+    """
+    hundredths = sum(scores[k] * w for k, w in WEIGHT_PERCENT.items())
+    return float((Decimal(hundredths) / 100).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
 
 
 def expected_verdict(scores: dict[str, int], overall: float, used_needs_review: bool) -> str:
