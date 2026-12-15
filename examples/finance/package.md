@@ -1,6 +1,6 @@
 # Costco's Real Product Isn't on the Shelves
 
-> How Costco makes money for THE MONEY FILES. Angle: Costco's real product is the membership card, not the goods on its shelves
+> How Costco makes money for LEDGER LANE. Angle: Costco's real product is the membership card, not the goods on its shelves
 
 **Audience:** US adults 18-44 curious about how familiar companies make money (United States, en-US)  
 **Runtime:** 39.5s (target 40s), 9 scenes, 102 words at documentary pace  

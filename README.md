@@ -150,8 +150,8 @@ agrees with the reference [`jsonschema`](https://pypi.org/project/jsonschema/) l
 | [Why GPS needs Einstein](examples/technology/) | Science | Several institutional sources, stylized illustrations |
 | [How radio saved the Eiffel Tower](examples/history/) | History | A parked `needs_review` claim, archival rights notes |
 
-The finance example uses the profile of **THE MONEY FILES**, a faceless Shorts channel about business,
-wealth, and corporate stories, and the first channel using ShortsForge in production.
+The finance example uses the profile of **LEDGER LANE**, a fictional faceless Shorts channel about how
+everyday companies make money.
 
 ## Repository layout
 

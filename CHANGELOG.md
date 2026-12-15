@@ -16,7 +16,7 @@ All notable changes to this project are documented here. The format follows
 - `validate_package.py`: dependency-free schema validation plus production rules for sourcing,
   timing, hooks, metadata, compliance, and score arithmetic.
 - `render_package.py`: Markdown review document from a package.
-- Examples for finance (Costco, THE MONEY FILES profile), technology (GPS and relativity),
+- Examples for finance (Costco, LEDGER LANE profile), technology (GPS and relativity),
   and history (Eiffel Tower and radio).
 - pytest suite, including parity tests against `jsonschema` and Agent Skills format checks.
 - GitHub Actions CI for Python 3.11, 3.12, and 3.13.
